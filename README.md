@@ -1,9 +1,9 @@
 # Language of World Art | Final Exam Review
 
-**[Open the full 63-question quiz](https://jbishal.github.io/language-of-world-art/)** · **[Practice Unit 8 only](https://jbishal.github.io/language-of-world-art/?unit=8)**
+**[Open the 78-question review](https://jbishal.github.io/language-of-world-art/)**
 
 Prepared by Bishal Kumar Jaiswal for Caldwell University’s AH-122-001, Fall 2026.
 
-The full review includes 23 questions from Unit 6, 20 from Unit 7 and 20 from Unit 8. Each question includes its original unit and number. Use the question map to jump to a unit or the artwork gallery to review by image.
+Practice and Exam mode both draw from one shuffled set of 78 questions. Unit 6 has 23 questions, Units 7 and 8 have 20 each and Unit 9 has 15. Every question shows its original unit and question number.
 
-Choose **Practice** for an explanation after each answer or **Exam mode** to see your score after submitting. Your browser saves progress separately for the full quiz and the Unit 8 set.
+Choose **Practice** to see an explanation after each answer. Choose **Exam mode** to review your score and answers after you submit. Use the question map to jump to a unit or the gallery to find a question by artwork. Your browser saves progress on this device.
